@@ -1,0 +1,1 @@
+https://github.com/KSP-RO/RSS-Textures/releases/download/v18.3/16384.zip
